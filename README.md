@@ -14,4 +14,4 @@
 
 ✦•┈๑⋅⋯ ─── ⋆⋅☆⋅⋆ ── ⋯⋅๑┈•✦
 
-<img width="480" height="233.5" alt="image" src="https://github.com/user-attachments/assets/f3e96a63-aa8f-4dbd-97cf-1370f7e431a9" />
+<img width="960" height="291.5" alt="mitenka" src="https://github.com/user-attachments/assets/45be02f0-cf56-49ef-9af4-082c7fbeb50a" />
