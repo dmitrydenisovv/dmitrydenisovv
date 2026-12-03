@@ -15,3 +15,7 @@
 ✦•┈๑⋅⋯ ─── ⋆⋅☆⋅⋆ ── ⋯⋅๑┈•✦
 
 <img width="720" height="218.625" alt="mitenka" src="https://github.com/user-attachments/assets/45be02f0-cf56-49ef-9af4-082c7fbeb50a" />
+
+<img width="720" height="218.625" alt="valera" src="https://github.com/user-attachments/assets/86b639a9-9133-476f-9493-3edce996a61d" />
+
+
