@@ -1,21 +1,14 @@
 <div align="center">
   
-✦•┈๑⋅⋯ ─── ⋆⋅☆⋅⋆ ── ⋯⋅๑┈•✦
+<img width="2048" height="218" alt="tumblr_b687e257a6a597d9010ead530db2f1e6_1174399c_2048" src="https://github.com/user-attachments/assets/b4337986-45d7-469b-8396-2d52d0d74ea4" />
   
 ㅤＷＥＬＣＯＭＥ ！
   
-<img width="747" height="235.5" alt="mitya-banner-mitya" src="https://github.com/user-attachments/assets/51211dde-cc62-41a4-a6e9-e52cc321fef9" />
+<img width="1024" height="768" alt="Untitled1317_20261221200639" src="https://github.com/user-attachments/assets/58ef0ba1-5e86-4926-890a-5e505f02f3d6" /> 
 
-₊ ⊹ ___Mitya__ <sup>ou</sup>  __Quinn___   .ᐟ 
+<img width="1024" height="768" alt="Untitled1317_20261221203250" src="https://github.com/user-attachments/assets/fdddef38-3e69-449b-b67c-41bc7e506aa2" />
 
-⤷ __for pt__ : C+H __always__ and very much <ins>encouraged</ins> !! I'm usually <ins>offtab</ins> , so __whisper__ me if u wanna int ! I'll do my best to respond ^_^
 
-⤷ I'm very specifically that one mitya mod with glasses btw /silly 
-
-✦•┈๑⋅⋯ ─── ⋆⋅☆⋅⋆ ── ⋯⋅๑┈•✦
-
-<img width="720" height="218.625" alt="mitenka" src="https://github.com/user-attachments/assets/45be02f0-cf56-49ef-9af4-082c7fbeb50a" />
-
-<img width="720" height="218.625" alt="valera" src="https://github.com/user-attachments/assets/86b639a9-9133-476f-9493-3edce996a61d" />
+[STRAWPAGE](https://rapidcatalysis.straw.page/home) ♱ [ATABOOK](https://energyspecialist.atabook.org/) ♱ [TREE !!](https://colormytree.me/2026/01KB9Z9C75TR4EEJG1PTPDX4SX)
 
 
