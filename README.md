@@ -8,6 +8,7 @@
 
 <img width="1024" height="768" alt="Untitled1317_20261221203250" src="https://github.com/user-attachments/assets/fdddef38-3e69-449b-b67c-41bc7e506aa2" />
 
+!! . THE SAME CHARACTERS IS RLLY JUST AN IWC !! but yaeh i dont mind too-too much but for some i might be a bit uncomfy ^^;
 
 [STRAWPAGE](https://rapidcatalysis.straw.page/home) ♱ [ATABOOK](https://energyspecialist.atabook.org/) ♱ [TREE !!](https://colormytree.me/2026/01KB9Z9C75TR4EEJG1PTPDX4SX)
 
